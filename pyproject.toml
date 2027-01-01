@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "faker-paymos"
-version = "1.0.0"
+version = "1.0.1"
 description = "Faker community provider for Paymos Merchant API v1 test fixtures, webhooks, Hosted Checkout URLs, RFC 9457 ProblemDetails, and secret redaction"
 readme = "README.md"
 license = "MIT"
